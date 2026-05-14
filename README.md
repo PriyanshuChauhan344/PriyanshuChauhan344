@@ -1,16 +1,63 @@
-## Hi there 👋
+# 👋 Hi, I'm Priyanshu Chauhan
 
-<!--
-**PriyanshuChauhan344/PriyanshuChauhan344** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering Student at Ganpat University
+🔐 Aspiring Cybersecurity Professional
+💻 Passionate about Ethical Hacking, Linux, and Network Security
+🚀 Currently building my skills through hands-on labs and projects
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+* 🌱 Currently learning:
+
+  * Cybersecurity Fundamentals
+  * Linux & Networking
+  * Web Application Security
+  * Python for Security
+
+* 🛠️ Tools & Technologies:
+
+  * Kali Linux
+  * Nmap
+  * Wireshark
+  * Burp Suite
+  * Git & GitHub
+  * Python
+  * C / C++
+
+* 🎯 Goals:
+
+  * Build real-world cybersecurity projects
+  * Contribute to open-source security tools
+  * Gain practical penetration testing skills
+  * Land a cybersecurity internship/job
+
+---
+
+## 📂 Current Projects
+
+🔹 Port Scanner using Python
+🔹 Basic Keylogger Detection Tool
+🔹 Network Monitoring Scripts
+🔹 Linux Automation Scripts
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername\&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername\&layout=compact)
+
+---
+
+## 🌐 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/priyanshu-chauhan-8a8a94362?utm_source=share_via&utm_content=profile&utm_medium=member_android
+* GitHub: https://github.com/PriyanshuChauhan344
+* Email: priyanshuchauhan9081@gmail.com
+
+---
+
+> “Learning cybersecurity one step at a time.” 🔐
