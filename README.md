@@ -12,7 +12,4 @@ Hi there 👋 I'm Priyanshu Chauhan<br><br>🎓 Computer Engineering Student at 
 ![](https://streak-stats.demolab.com/?user=PriyanshuChauhan344&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=PriyanshuChauhan344&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=PriyanshuChauhan344&icon=0&color=0)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
